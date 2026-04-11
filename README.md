@@ -1,100 +1,140 @@
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!--               KAUSHAL PATHAK — GitHub Profile README          -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+
 <div align="center">
 
-# Hi, I'm Kaushal 👋
+```
+██╗  ██╗ █████╗ ██╗   ██╗███████╗██╗  ██╗ █████╗ ██╗
+██║ ██╔╝██╔══██╗██║   ██║██╔════╝██║  ██║██╔══██╗██║
+█████╔╝ ███████║██║   ██║███████╗███████║███████║██║
+██╔═██╗ ██╔══██║██║   ██║╚════██║██╔══██║██╔══██║██║
+██║  ██╗██║  ██║╚██████╔╝███████║██║  ██║██║  ██║███████╗
+╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
+```
 
-### builder · learner · problem solver
+### Systems Programmer · C++ Developer · Final-Year CSE @ JEC Jaipur
 
-[![GitHub followers](https://img.shields.io/github/followers/Kaushal-Pathak?label=Followers&style=flat-square&color=0d1117&labelColor=30363d)](https://github.com/Kaushal-Pathak?tab=followers)
-[![GitHub User's stars](https://img.shields.io/github/stars/Kaushal-Pathak?label=Total%20Stars&style=flat-square&color=0d1117&labelColor=30363d)](https://github.com/Kaushal-Pathak)
-![Profile views](https://komarev.com/ghpvc/?username=Kaushal-Pathak&style=flat-square&color=0d1117&label=Profile+Views)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-kaushal--pathak--kp-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/kaushal-pathak-kp)
+[![Email](https://img.shields.io/badge/Email-kaushalpathak203@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kaushalpathak203@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Kaushal--Pathak-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal-Pathak)
+![Visitors](https://komarev.com/ghpvc/?username=Kaushal-Pathak&style=flat-square&color=1A3C6E)
 
 </div>
 
 ---
 
-## ⚡ About Me
+## 👨‍💻 About Me
 
-```cpp
-#include <iostream>
-#include <vector>
-#include <string>
+I'm a C++ systems developer who builds things that run fast, stay stable, and actually solve problems. My work spans networked backends, neural network inference, real-time signal processing, and GUI applications — all in C/C++17.
 
-struct KaushalPathak {
-    std::vector<std::string> languages = { "C++", "C", "Python", "QML" };
-    std::vector<std::string> focus     = { "Systems Programming", "Desktop Apps", "ML/AI" };
-    std::vector<std::string> tools     = { "CMake", "Qt Framework", "scikit-learn" };
-    std::string currently              = "Building cool stuff, one commit at a time";
-
-    void say_hi() {
-        std::cout << "Thanks for dropping by! Let's build something great together." << std::endl;
-    }
-};
-
-int main() {
-    KaushalPathak me;
-    me.say_hi();
-    return 0;
-}
-```
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech |
-|--------|-------------|------|
-| [🎵 Music Player](https://github.com/Kaushal-Pathak/Music-Player) | A full-featured desktop music player | `C++` |
-| [💬 Velocity Messenger](https://github.com/Kaushal-Pathak/Velocity_Messenger) | Fast, lightweight messaging application | `C++` `CMake` |
-| [💰 Personal Finance Tracker](https://github.com/Kaushal-Pathak/Personal-Finance-Tracker) | Track income, expenses & savings goals | `Python` |
-| [📧 Email Spam Detection](https://github.com/Kaushal-Pathak/Email-Spam-Detection-) | ML-powered spam classifier | `C++` `Python` `QML` |
-| [🐍 Python Training](https://github.com/Kaushal-Pathak/Python_Training) | Python exercises & learning projects | `Python` |
-| [⚙️ C Projects](https://github.com/Kaushal-Pathak/C-Projects-) | Low-level C programs and experiments | `C` |
+- 🎓 **B.Tech CSE**, Jaipur Engineering College — Class of 2026
+- 🏆 **Vice President**, Training & Placement Club — coordinated 200+ students
+- ⚡ **GATE CS** qualified | Inter-college hackathon winner
+- 🧩 300+ DSA problems solved in C++
+- 📍 Based in Jaipur, India — open to Bangalore & remote roles
+- 🚀 **Immediate joiner** | Targeting C++ Developer / SDE roles
 
 ---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
+**Core Languages**
 
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C)
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![QML](https://img.shields.io/badge/QML-0d1117?style=for-the-badge&logo=qt&logoColor=41CD52)
-![CMake](https://img.shields.io/badge/CMake-0d1117?style=for-the-badge&logo=cmake&logoColor=064F8C)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+![C++](https://img.shields.io/badge/C%2B%2B17-Systems-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-Embedded-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Python](https://img.shields.io/badge/Python-Scripting-3776AB?style=flat-square&logo=python&logoColor=white)
 
-</div>
+**Systems & Infrastructure**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![CMake](https://img.shields.io/badge/CMake-Build-064F8C?style=flat-square&logo=cmake&logoColor=white)
+![GDB](https://img.shields.io/badge/GDB-Debugging-FF6600?style=flat-square&logoColor=white)
+![Multithreading](https://img.shields.io/badge/Multithreading-Concurrency-8B0000?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Frameworks & Libraries**
+
+![Qt](https://img.shields.io/badge/Qt_6.5-GUI-41CD52?style=flat-square&logo=qt&logoColor=white)
+![QML](https://img.shields.io/badge/QML-Frontend-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Eigen](https://img.shields.io/badge/Eigen-Linear_Algebra-blue?style=flat-square)
+![Arduino](https://img.shields.io/badge/Arduino-Embedded_C-00979D?style=flat-square&logo=arduino&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### ⚡ Real-Time Signal Scoring Engine
+> Concurrent C++ · Sub-500ms latency · Lock-based thread safety
+
+A high-throughput signal processing engine built for low-latency environments. Uses concurrent C++ with careful lock management to maintain deterministic sub-500ms response times under load.
+
+`C++17` `Multithreading` `Lock-free design` `Performance profiling`
+
+---
+
+### 💬 [Velocity Messenger](https://github.com/Kaushal-Pathak/Velocity_Messenger)
+> C++17 · Qt 6.5 · TCP/IP · SQLite · Python bridge
+
+Cross-platform desktop chat application featuring a custom TCP server, `QAbstractListModel`-based message rendering with `QMutex`/`QMutexLocker` thread safety, SQLite persistence, and a Python sentiment analysis bridge. Clean MVC architecture with dark-themed QML UI.
+
+`C++17` `Qt 6.5` `QML` `TCP/IP Sockets` `SQLite` `Python` `CMake` `MVC`
+
+---
+
+### 🧠 ZeroNet — Neural Network from Scratch
+> C++17 · Eigen · Backpropagation · He Initialization
+
+A feedforward neural network engine implemented in pure C++ using the Eigen library. Supports configurable layer depth, He weight initialization, backpropagation, and includes XOR and sine wave regression demos — no ML framework dependencies.
+
+`C++17` `Eigen` `Backpropagation` `Linear Algebra` `ML from scratch`
+
+---
+
+### 🤖 Arduino Sensor-Driven Robots
+> Embedded C · State Machines · Sensor Drivers
+
+Autonomous robots built on Arduino with custom sensor driver implementations and finite state machine controllers. Focused on reliable real-world behavior through clean embedded design patterns.
+
+`Embedded C` `Arduino` `State Machines` `Hardware drivers` `Sensors`
 
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Kaushal-Pathak&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaushal-Pathak&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=8b949e" />
-</div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kaushal-Pathak&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" />
+![Kaushal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kaushal-Pathak&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kaushal-Pathak&layout=compact&theme=tokyonight&hide_border=true)
+
 </div>
 
 ---
 
-## 🌱 Currently
+## 🏅 Achievements
 
-- 🔭 Working on **systems-level projects** in C and C++
-- 🐍 Deepening my **Python** skills — ML, automation, and beyond
-- 🎯 Goal: Ship more open-source tools that solve real problems
-- 💡 Always curious, always building
+| | |
+|---|---|
+| 🎯 **GATE CS** | Qualified — Graduate Aptitude Test in Engineering |
+| 🏆 **Hackathon** | Inter-college winner |
+| 👥 **Leadership** | VP, T&P Club — drove placements for 200+ students |
+| 💻 **DSA** | 300+ problems solved in C++ |
+
+---
+
+## 📫 Let's Connect
+
+I'm actively looking for **C++ Developer** and **SDE** roles — especially in systems programming, FinTech backends, HPC, or infrastructure. Open to remote and Bangalore-based opportunities.
+
+> 📧 [kaushalpathak203@gmail.com](mailto:kaushalpathak203@gmail.com)  
+> 💼 [linkedin.com/in/kaushal-pathak-kp](https://linkedin.com/in/kaushal-pathak-kp)  
+> 📱 +91 89495 96628
 
 ---
 
 <div align="center">
 
-*"First, solve the problem. Then, write the code."*
-
-[![GitHub](https://img.shields.io/badge/GitHub-@Kaushal--Pathak-0d1117?style=flat-square&logo=github&logoColor=white)](https://github.com/Kaushal-Pathak)
+*"Build systems that don't lie — not even under pressure."*
 
 </div>
